@@ -12,9 +12,12 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.example.componentes2.componentes.MyCheckBox
 import com.example.componentes2.componentes.MyIcon
 import com.example.componentes2.componentes.MyProgressBar1
 import com.example.componentes2.componentes.MyProgressBar2
+import com.example.componentes2.componentes.MyProgressBar3
+import com.example.componentes2.componentes.MySwitch
 import com.example.componentes2.ui.theme.Componentes2Theme
 
 class MainActivity : ComponentActivity() {
@@ -37,8 +40,11 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Column (modifier = modifier){
-        MyIcon()
-        MyProgressBar2()
+        //MyIcon()
+        //MyProgressBar2()
+        //MyProgressBar3()
+        //MySwitch()
+        MyCheckBox()
     }
 }
 
